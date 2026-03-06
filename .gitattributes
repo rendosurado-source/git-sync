@@ -1,0 +1,3 @@
+
+https://dns.google/dns-query filter=lfs diff=lfs merge=lfs -text
+DNS.google filter=lfs diff=lfs merge=lfs -text
